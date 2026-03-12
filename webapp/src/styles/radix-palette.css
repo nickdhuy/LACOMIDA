@@ -1,0 +1,92 @@
+/**
+ * Radix-style palette – from SVG reference.
+ * Dark theme: #0d0d0d background, warm gray scale, amber/orange accent.
+ * Gray: gray-1 darkest → gray-12 lightest.
+ */
+
+:root {
+  /* Background (from SVG full rect) */
+  --app-bg: #0d0d0d;
+
+  /* Gray scale (row 3 in SVG: dark → light) */
+  --gray-1: #0f0c0a;
+  --gray-2: #1b1815;
+  --gray-3: #26211d;
+  --gray-4: #2e2823;
+  --gray-5: #362f29;
+  --gray-6: #413830;
+  --gray-7: #51463b;
+  --gray-8: #6d5d4e;
+  --gray-9: #7c6957;
+  --gray-10: #8a7765;
+  --gray-11: #c1b09f;
+  --gray-12: #f2ede8;
+
+  /* Semantic aliases – dark theme */
+  --surface: var(--gray-3);
+  --text: var(--gray-12);
+  --text-muted: var(--gray-10);
+  --border: var(--gray-6);
+
+  /* Amber/orange scale (row 1 in SVG) */
+  --amber-1: #100c09;
+  --amber-2: #1c1612;
+  --amber-3: #2d1f14;
+  --amber-4: #3e250f;
+  --amber-5: #4b2d13;
+  --amber-6: #5a3a1d;
+  --amber-7: #6f4a29;
+  --amber-8: #8f5e34;
+  --amber-9: #e68f3d;
+  --amber-10: #da842f;
+  --amber-11: #f4ab6d;
+  --amber-12: #fbdfc9;
+
+  /* Semantic accent */
+  --accent: var(--amber-9);
+  --accent-soft: var(--amber-11);
+  --accent-pale: var(--amber-12);
+
+  /* Orange alpha row (row 2 in SVG) */
+  --orange-alpha-1: #cd000004;
+  --orange-alpha-2: #fd9d5d10;
+  --orange-alpha-3: #fd944222;
+  --orange-alpha-4: #fe831734;
+  --orange-alpha-5: #fd892442;
+  --orange-alpha-6: #fd993f52;
+  --orange-alpha-7: #fda35268;
+  --orange-alpha-8: #ffa45689;
+  --orange-alpha-9: #ff9e43e5;
+  --orange-alpha-10: #fe9935d9;
+  --orange-alpha-11: #feb271f4;
+  --orange-alpha-12: #ffe3ccfb;
+
+  /* Warm/sand alpha row (row 4 in SVG) */
+  --warm-alpha-1: #b7000003;
+  --warm-alpha-2: #fcc9960f;
+  --warm-alpha-3: #facaa51b;
+  --warm-alpha-4: #fed2ae23;
+  --warm-alpha-5: #fbd3b02c;
+  --warm-alpha-6: #ffd5b037;
+  --warm-alpha-7: #fed7b048;
+  --warm-alpha-8: #fdd5b066;
+  --warm-alpha-9: #ffd6af75;
+  --warm-alpha-10: #ffdab784;
+  --warm-alpha-11: #ffe8d1be;
+  --warm-alpha-12: #fef9f3f2;
+
+  /* Blue alpha (kept for links/secondary if needed) */
+  --blue-alpha-1: #e1efff76;
+  --blue-alpha-2: #c5e0ff4f;
+  --blue-alpha-12: #000204df;
+
+  /* Overlays (convenience) */
+  --overlay-orange: var(--orange-alpha-9);
+  --overlay-blue: var(--blue-alpha-1);
+
+  /* Map search bar only – light palette for contrast on dark map. Do not override with global theme. */
+  --search-bar-bg: #fff3e5;
+  --search-bar-text: #1b1815;
+  --search-bar-border: #e0d5c9;
+  --search-bar-muted: #6d5d4e;
+}

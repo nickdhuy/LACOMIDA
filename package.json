@@ -1,0 +1,11 @@
+{
+  "name": "lacomida",
+  "private": true,
+  "description": "LACOMIDA MVP PWA – food visit tracking",
+  "workspaces": [
+    "data-layer"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspace=lacomida-data-layer"
+  }
+}
